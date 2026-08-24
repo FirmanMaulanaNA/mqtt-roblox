@@ -1,0 +1,13 @@
+{
+  "name": "mqtt-roblox-bridge",
+  "version": "1.0.0",
+  "description": "MQTT bridge for Roblox HttpService",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mqtt": "^5.13.0"
+  }
+}
